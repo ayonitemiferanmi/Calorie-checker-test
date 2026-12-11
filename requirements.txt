@@ -12,9 +12,8 @@
 #fastapi
 #python-multipart
 
-fastapi
+streamlit
+ultralytics
 pillow
 numpy
-ultralytics
-Python-IO
 requests
