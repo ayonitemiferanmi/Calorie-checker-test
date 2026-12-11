@@ -6,7 +6,7 @@ Created on Tue Oct  1 09:32:16 2024
 """
 
 import streamlit as st
-from ultralytics import YOLOv10
+from ultralytics import YOLO
 from PIL import Image
 import numpy as np
 import requests
@@ -28,7 +28,7 @@ def download_model(url, output_path):
 def load_model():
     if not os.path.exists(MODEL_PATH):
         download_model(HF_MODEL_URL, MODEL_PATH)
-    return YOLOv10(MODEL_PATH, task="detect")
+    return YOLO(MODEL_PATH, task="detect")
 
 
 def app():
